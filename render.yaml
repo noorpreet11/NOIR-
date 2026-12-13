@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: noir-showroom
+    runtime: node
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/cars
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

@@ -1,0 +1,169 @@
+[
+  {
+    "id": "ferrari",
+    "brand": "Ferrari",
+    "model": "LaFerrari",
+    "engine": "Hybrid V12",
+    "hp": 950,
+    "sprint": 2.6,
+    "speed": 350,
+    "price": 1400000,
+    "photos": [
+      "/Images/f2.jpeg",
+      "/Images/f1.jpeg",
+      "/Images/f3.jpeg",
+      "/Images/f4.jpeg",
+      "/Images/ff8.jpeg"
+    ]
+  },
+  {
+    "id": "aston",
+    "brand": "Aston Martin",
+    "model": "Vantage",
+    "engine": "Twin-turbo V8",
+    "hp": 656,
+    "sprint": 3.5,
+    "speed": 325,
+    "price": 191000,
+    "photos": [
+      "/Images/am2.jpeg",
+      "/Images/am1.jpeg",
+      "/Images/am3.jpeg",
+      "/Images/am4.jpeg",
+      "/Images/am5.jpeg"
+    ]
+  },
+  {
+    "id": "jesko",
+    "brand": "Koenigsegg",
+    "model": "Jesko",
+    "engine": "Twin-turbo V8",
+    "hp": 1280,
+    "sprint": 2.5,
+    "speed": 400,
+    "price": 3000000,
+    "photos": [
+      "/Images/j1.jpeg",
+      "/Images/j2.jpeg",
+      "/Images/j3.jpeg",
+      "/Images/j4.jpeg",
+      "/Images/j5.jpeg"
+    ]
+  },
+  {
+    "id": "porsche",
+    "brand": "Porsche",
+    "model": "911 Carrera",
+    "engine": "Flat-six",
+    "hp": 388,
+    "sprint": 4.1,
+    "speed": 294,
+    "price": 120000,
+    "photos": [
+      "/Images/download_(3).jpg_2K_202607301024.jpeg",
+      "/Images/download_(1).jpg_2K_202607301024.jpeg",
+      "/Images/download_(2).jpg_2K_202607301024.jpeg",
+      "/Images/download_(4).jpg_2K_202607301024.jpeg"
+    ]
+  },
+  {
+    "id": "bugatti",
+    "brand": "Bugatti",
+    "model": "Tourbillon",
+    "engine": "Hybrid V16",
+    "hp": 1800,
+    "sprint": 2,
+    "speed": 380,
+    "price": 4100000,
+    "photos": [
+      "/Images/b1.jpeg",
+      "/Images/b2.jpeg",
+      "/Images/b3.jpeg",
+      "/Images/b4.jpeg"
+    ]
+  },
+  {
+    "id": "bentley",
+    "brand": "Bentley",
+    "model": "Continental GT",
+    "engine": "Hybrid V8",
+    "hp": 771,
+    "sprint": 3.2,
+    "speed": 335,
+    "price": 300000,
+    "photos": [
+      "/Images/be4.jpeg",
+      "/Images/be1.jpeg",
+      "/Images/be2.jpeg",
+      "/Images/be3.jpeg",
+      "/Images/be5.jpeg"
+    ]
+  },
+  {
+    "id": "rolls",
+    "brand": "Rolls-Royce",
+    "model": "Cullinan",
+    "engine": "Twin-turbo V12",
+    "hp": 563,
+    "sprint": 5.2,
+    "speed": 250,
+    "price": 400000,
+    "photos": [
+      "/Images/rr7.jpeg",
+      "/Images/rr5.jpeg",
+      "/Images/rr4.jpeg",
+      "/Images/rr1.jpeg"
+    ]
+  },
+  {
+    "id": "mercedes",
+    "brand": "Mercedes-Maybach",
+    "model": "S-Class",
+    "engine": "Twin-turbo V12",
+    "hp": 621,
+    "sprint": 4.5,
+    "speed": 250,
+    "price": 235000,
+    "photos": [
+      "/Images/s3.jpeg",
+      "/Images/s2.jpeg",
+      "/Images/s1.jpeg",
+      "/Images/s4.jpeg",
+      "/Images/s5.jpeg"
+    ]
+  },
+  {
+    "id": "lamborghini",
+    "brand": "Lamborghini",
+    "model": "Revuelto",
+    "engine": "Hybrid V12",
+    "hp": 1001,
+    "sprint": 2.5,
+    "speed": 350,
+    "price": 608000,
+    "photos": [
+      "/Images/l2.jpeg",
+      "/Images/l1.jpeg",
+      "/Images/l3.jpeg",
+      "/Images/l4.jpeg",
+      "/Images/l5.jpeg"
+    ]
+  },
+  {
+    "id": "cadillac",
+    "brand": "Cadillac",
+    "model": "Escalade",
+    "engine": "Supercharged V8",
+    "hp": 682,
+    "sprint": 4.4,
+    "speed": 200,
+    "price": 155000,
+    "photos": [
+      "/Images/c4.jpeg",
+      "/Images/c1.jpeg",
+      "/Images/c2.jpeg",
+      "/Images/c3.jpeg",
+      "/Images/c5.jpeg"
+    ]
+  }
+]

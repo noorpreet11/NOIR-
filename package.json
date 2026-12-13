@@ -1,0 +1,37 @@
+{
+  "name": "noir-react-showroom",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "esbuild news.cjs --bundle --platform=node --outfile=runtime/news.cjs && vite build",
+    "preview": "node server.cjs",
+    "start": "node server.cjs",
+    "test": "vitest run --environment jsdom",
+    "api": "node server.cjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bodoni-moda": "^5.3.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@reduxjs/toolkit": "^2.8.2",
+    "fast-xml-parser": "^5.12.1",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^6.30.6"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.3",
+    "@vitejs/plugin-react": "^4.6.0",
+    "esbuild": "^0.25.12",
+    "jsdom": "^26.1.0",
+    "prettier": "^3.10.2",
+    "vite": "^6.3.5",
+    "vitest": "^3.2.7"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

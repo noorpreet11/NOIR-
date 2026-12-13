@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>NOIR · Project demonstration</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #0c0d10;
+      color: white;
+      font: clamp(16px, 1.65vw, 27px)/1.55 system-ui;
+    }
+    section {
+      padding: 10vh 7vw 15vh;
+      min-height: 100svh;
+      background:
+        linear-gradient(90deg, #0c0d10 35%, transparent 76%),
+        var(--car) right center/60% auto no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    section[hidden] {
+      display: none;
+    }
+    small {
+      font-size: 0.64em;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      color: #e5c69a;
+    }
+    h1 {
+      font: normal 6vw/1.02 Georgia;
+      letter-spacing: -0.045em;
+      margin: 0.45em 0;
+      width: 54%;
+    }
+    p {
+      max-width: 43%;
+      color: #d5d4da;
+      margin: 0;
+    }
+    footer {
+      position: fixed;
+      bottom: 4vh;
+      left: 7vw;
+      display: flex;
+      gap: 18px;
+      align-items: center;
+    }
+    button {
+      padding: 10px 18px;
+      border: 1px solid #777;
+      border-radius: 40px;
+      color: white;
+      background: #14151a;
+      cursor: pointer;
+    }
+    button:disabled {
+      opacity: 0.4;
+    }
+    span {
+      font-size: 15px;
+    }
+    @media (max-width: 700px) {
+      section {
+        background:
+          linear-gradient(#0c0d10 46%, transparent),
+          var(--car) center bottom/cover;
+        padding-top: 8vh;
+        justify-content: start;
+      }
+      p,
+      h1 {
+        width: 100%;
+        max-width: none;
+      }
+      h1 {
+        font-size: 10vw;
+      }
+    }
+  </style>
+  <section style="--car: url(&quot;public/Images/f2.jpeg&quot;)">
+    <small>NOIR / Front End Engineering II</small>
+    <h1>Which car fits the brief?</h1>
+    <p>
+      A buyer has $500,000 and wants the quickest sprint to 100 km/h. NOIR
+      brings the shortlist, performance figures and monthly costs into one
+      showroom.
+    </p>
+  </section>
+  <section hidden style="--car: url(&quot;public/Images/am2.jpeg&quot;)">
+    <small>01 / Buyer journey</small>
+    <h1>From ten cars to two</h1>
+    <p>
+      Filter by budget. Compare the Vantage and Continental GT. Predict the
+      winner before starting the simulated sprint.
+    </p>
+  </section>
+  <section hidden style="--car: url(&quot;public/Images/b1.jpeg&quot;)">
+    <small>02 / Architecture</small>
+    <h1>One selection, three views</h1>
+    <p>
+      React Router opens each model by ID. Redux connects its Save button to the
+      header count and garage. Local storage restores choices on refresh.
+    </p>
+  </section>
+  <section hidden style="--car: url(&quot;public/Images/j1.jpeg&quot;)">
+    <small>03 / Data and reliability</small>
+    <h1>What if the feed fails?</h1>
+    <p>
+      Node serves the catalogue independently of news feeds. The news panel handles a
+      pending request, articles, an empty feed and a failed request with retry.
+    </p>
+  </section>
+  <section hidden style="--car: url(&quot;public/Images/be4.jpeg&quot;)">
+    <small>04 / Live demonstration</small>
+    <h1>Save the build</h1>
+    <p>
+      Change the wheels and deposit. Test the booking form with an invalid
+      entry, then save a future slot. Refresh the garage and check what
+      persisted.
+    </p>
+  </section>
+  <section hidden style="--car: url(&quot;public/Images/l2.jpeg&quot;)">
+    <small>05 / Verification</small>
+    <h1>What did we prove?</h1>
+    <p>
+      15 automated checks cover state, finance, matching, validation and news
+      responses. The sprint uses sample times, and appointments stay on this
+      device.
+    </p>
+  </section>
+  <footer>
+    <button onclick="show(i - 1)">← Back</button><span></span
+    ><button onclick="show(i + 1)">Next →</button>
+  </footer>
+  <script>
+    let i = 0;
+    const slides = [...document.querySelectorAll("section")],
+      buttons = document.querySelectorAll("button");
+    function show(n) {
+      i = Math.min(slides.length - 1, Math.max(n, 0));
+      slides.forEach((s, k) => (s.hidden = k !== i));
+      document.querySelector("span").textContent =
+        i + 1 + " / " + slides.length;
+      buttons[0].disabled = i === 0;
+      buttons[1].disabled = i === slides.length - 1;
+    }
+    onkeydown = (e) => {
+      if (e.key === "ArrowRight") show(i + 1);
+      if (e.key === "ArrowLeft") show(i - 1);
+    };
+    show(0);
+  </script>
+</html>
